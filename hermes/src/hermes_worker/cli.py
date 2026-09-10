@@ -12,6 +12,8 @@ import typer
 from hermes_worker.config import WorkerConfig
 from hermes_worker.worker import Worker
 
+import utils.transport
+import utils.session
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
