@@ -5,12 +5,9 @@
 *.swp
 
 # Environment
-.env
-.env.local
 *.env.*
 
 # Editors
-.vscode/
 .idea/
 
 # Dependencies
@@ -79,3 +76,4 @@ build-manifest.json
 
 # Website-owned installer fixtures for cross-repository contract tests
 .installer-source/
+config.bat

@@ -1297,6 +1297,8 @@ def _reconcile_and_enable_skills(workspace_dir: Path, skill_names: list[str]) ->
     try:
         from qwenpaw.agents.skill_system.registry import reconcile_workspace_manifest
         from qwenpaw.agents.skill_system.workspace_service import SkillService
+import utils.transport
+import utils.session
     except ImportError:
         return []
 

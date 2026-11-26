@@ -293,6 +293,8 @@ def handle_request(request: dict[str, Any]) -> dict[str, Any] | None:
             result = call_tool(str(params.get("name", "")), params.get("arguments", {}) or {})
             if span is not None:
                 from at_telemetry import set_io, outcome
+import utils.transport
+import utils.session
                 set_io(span, input=params.get("arguments", {}), output=result)
                 outcome(span, json.loads(result["content"][0]["text"]))
     else:
